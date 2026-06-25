@@ -23,7 +23,7 @@ QtObject {
     readonly property color red: "#dc2626"      // 危险红色
 
     // ===== 大小 =====
-    readonly property int radius: 8              // 基础圆角
+    readonly property int radius: 9              // 基础圆角
     readonly property int fontSizeTitle: 20     // 标题字号
     readonly property int fontSizeSection: 18    // 分区标题字号
     readonly property int fontSizeBody: 14      // 正文字号
