@@ -14,6 +14,7 @@ Rectangle{
     Layout.fillWidth: true
     Layout.preferredHeight: 58
     border.width: 1
+    border.color: "#d8e0ec"
 
     //简单的水平排列
     RowLayout  {

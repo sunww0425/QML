@@ -21,6 +21,10 @@ qt_add_qml_module(appMyNextTodo
     QML_FILES components/TopBar.qml
     QML_FILES components/FilterBar.qml
     QML_FILES style/Theme.qml
+    QML_FILES components/TodoList.qml
+    QML_FILES components/DetailInfo.qml
+    QML_FILES components/StatusBar.qml
+    QML_FILES components/TaskCard.qml
 )
 
 set_target_properties(appMyNextTodo PROPERTIES
